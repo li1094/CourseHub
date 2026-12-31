@@ -1,0 +1,27 @@
+# Runtime data, credentials, logs, and local caches
+data/
+*.log
+*.tmp
+*.bak
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mcp-trash/
+
+# Local private helpers (personal Chrome CDP / cookies)
+core/gemini_cdp.py
+workers/gemini_web_ask.mjs
+bin/chaoxing.exe
+bin/chaoxing.log
+bin/cookies.txt
+
+# Build & packaging artifacts (distributed via GitHub Releases)
+build/
+dist/
+installer/
+*.spec
+*.iss
+
+# Local question banks (excluded from public repo; updater preserves existing local banks)
+workers/builtin_banks/

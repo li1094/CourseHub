@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ShizukuDark~TenmuShinryuusai",
+    "label": "暗夜天梦",
+    "tone": "dark",
+    "side": "right",
+    "bgUrl": "/shizuku/themes/02_ShizukuDark~TenmuShinryuusai.webp",
+    "sdBase": "/shizuku/sd/Shizuku",
+    "portraitUrl": "/shizuku/portraits/02_ShizukuDark~TenmuShinryuusai_portrait.webp"
+  },
+  {
+    "id": "ShizukuDarkAnimalEars~TenmuShinryuusai",
+    "label": "暗夜兽耳",
+    "tone": "dark",
+    "side": "right",
+    "bgUrl": "/shizuku/themes/03_ShizukuDarkAnimalEars~TenmuShinryuusai.webp",
+    "sdBase": "/shizuku/sd/Shizuku",
+    "portraitUrl": "/shizuku/portraits/03_ShizukuDarkAnimalEars~TenmuShinryuusai_portrait.webp"
+  },
+  {
+    "id": "ShizukuSakuraNight",
+    "label": "夜樱水晶雫",
+    "tone": "dark",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/04_ShizukuSakuraNight.webp",
+    "sdBase": "/shizuku/sd/ShizukuSakura",
+    "portraitUrl": "/shizuku/portraits/04_ShizukuSakuraNight_portrait.webp"
+  },
+  {
+    "id": "ShizukuKotatsuNight",
+    "label": "深夜暖炉",
+    "tone": "dark",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/05_ShizukuKotatsuNight.webp",
+    "sdBase": "/shizuku/sd/ShizukuKotatsu",
+    "portraitUrl": "/shizuku/portraits/05_ShizukuKotatsuNight_portrait.webp"
+  },
+  {
+    "id": "ShizukuMikoNight",
+    "label": "夜色巫女",
+    "tone": "dark",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/06_ShizukuMikoNight.webp",
+    "sdBase": "/shizuku/sd/ShizukuMiko",
+    "portraitUrl": "/shizuku/portraits/06_ShizukuMikoNight_portrait.webp"
+  },
+  {
+    "id": "ShizukuWinterLamp",
+    "label": "冬夜暖灯",
+    "tone": "dark",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/07_ShizukuWinterLamp.webp",
+    "sdBase": "/shizuku/sd/ShizukuWinterLamp",
+    "portraitUrl": "/shizuku/portraits/07_ShizukuWinterLamp_portrait.webp"
+  },
+  {
+    "id": "ShizukuLiteratureGirlwithGlasses",
+    "label": "眼镜文学少女",
+    "tone": "light",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/01_ShizukuLiteratureGirlwithGlasses.webp",
+    "sdBase": "/shizuku/sd/ShizukuLiteratureGirlwithGlasses",
+    "portraitUrl": "/shizuku/portraits/01_ShizukuLiteratureGirlwithGlasses_portrait.webp"
+  },
+  {
+    "id": "ShizukuMaidCute",
+    "label": "可爱女仆",
+    "tone": "light",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/08_ShizukuMaidCute.webp",
+    "sdBase": "/shizuku/sd/ShizukuMaidCute",
+    "portraitUrl": "/shizuku/portraits/08_ShizukuMaidCute_portrait.webp"
+  },
+  {
+    "id": "ShizukuSakura",
+    "label": "春樱水晶雫",
+    "tone": "light",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/10_ShizukuSakura.webp",
+    "sdBase": "/shizuku/sd/ShizukuSakura",
+    "portraitUrl": "/shizuku/portraits/10_ShizukuSakura_portrait.webp"
+  },
+  {
+    "id": "ShizukuLiteratureGirl",
+    "label": "文学少女",
+    "tone": "light",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/11_ShizukuLiteratureGirl.webp",
+    "sdBase": "/shizuku/sd/ShizukuLiteratureGirl",
+    "portraitUrl": "/shizuku/portraits/11_ShizukuLiteratureGirl_portrait.webp"
+  },
+  {
+    "id": "Shizuku",
+    "label": "经典原版",
+    "tone": "light",
+    "side": "left",
+    "bgUrl": "/shizuku/themes/12_Shizuku.webp",
+    "sdBase": "/shizuku/sd/Shizuku",
+    "portraitUrl": "/shizuku/portraits/12_Shizuku_portrait.webp"
+  }
+]

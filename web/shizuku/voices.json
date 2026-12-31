@@ -1,0 +1,82 @@
+[
+  {
+    "file": "01_startup.wav",
+    "url": "/shizuku/voices/01_startup.wav",
+    "event": "startup",
+    "jp": "起動完了っと！音声通知もばっちり！",
+    "zh": "启动完成啦！语音通知也妥妥的！",
+    "duration": 4.0
+  },
+  {
+    "file": "02_standby.wav",
+    "url": "/shizuku/voices/02_standby.wav",
+    "event": "start",
+    "jp": "気になることがあったら、すぐにお知らせしますね！",
+    "zh": "有什么值得留意的事，我会立刻通知你的哦！",
+    "duration": 3.25
+  },
+  {
+    "file": "03_done_yokatta.wav",
+    "url": "/shizuku/voices/03_done_yokatta.wav",
+    "event": "done",
+    "jp": "よかったー！",
+    "zh": "太好啦！",
+    "duration": 1.5
+  },
+  {
+    "file": "04_done_yokattane.wav",
+    "url": "/shizuku/voices/04_done_yokattane.wav",
+    "event": "done",
+    "jp": "よかったね！",
+    "zh": "太好了呢！",
+    "duration": 1.25
+  },
+  {
+    "file": "05_done_lucky.wav",
+    "url": "/shizuku/voices/05_done_lucky.wav",
+    "event": "done",
+    "jp": "ラッキー！",
+    "zh": "Lucky！",
+    "duration": 1.27
+  },
+  {
+    "file": "06_alert_check.wav",
+    "url": "/shizuku/voices/06_alert_check.wav",
+    "event": "alert",
+    "jp": "ねぇ、早く確認してほしいな〜",
+    "zh": "呐，快点确认一下嘛～",
+    "duration": 3.35
+  },
+  {
+    "file": "07_alert_help.wav",
+    "url": "/shizuku/voices/07_alert_help.wav",
+    "event": "alert",
+    "jp": "お願い、なんとかしてよー！",
+    "zh": "拜托啦，快想办法处理一下嘛！",
+    "duration": 3.0
+  },
+  {
+    "file": "08_alert_komatta.wav",
+    "url": "/shizuku/voices/08_alert_komatta.wav",
+    "event": "error",
+    "jp": "困ったなー…",
+    "zh": "真伤脑筋呢…",
+    "duration": 1.85
+  },
+  {
+    "file": "09_alert_doushiyo.wav",
+    "url": "/shizuku/voices/09_alert_doushiyo.wav",
+    "event": "error",
+    "jp": "どうしよう…",
+    "zh": "怎么办呀…",
+    "duration": 1.7
+  },
+  {
+    "file": "10_sorry.wav",
+    "url": "/shizuku/voices/10_sorry.wav",
+    "event": "error",
+    "jp": "うーん、ごめんなさい…",
+    "zh": "唔……对不起呢…",
+    "duration": 2.27
+  }
+]
