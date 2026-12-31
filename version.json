@@ -1,9 +1,9 @@
 {
-  "version": "v1.1.0",
-  "notes": "1. 新增 GitHub Releases 自动联网检查更新（支持多路国内加速镜像免翻墙拉取 + 弹窗一键原地更新）\n2. 新增「允许快速答完看答案再重答」可控开关（期末考试硬性保护永不盲交）\n3. 优化在浙学无 AI / 拒答拦截与前端配置防竞态保存\n4. 增量更新自动保留原有配置、AI Key、登录状态及旧版已有题库",
-  "patch_name": "CourseHub-v1.1.0-Patch.exe",
-  "patch_url": "https://github.com/li1094/CourseHub/releases/download/v1.1.0/CourseHub-v1.1.0-Patch.exe",
-  "patch_sha256": "5f48ecf6107ed8027d395515706663b7d9d52da4abcf7996ec36f0284a8216b4",
-  "patch_size": 16039512,
-  "release_url": "https://github.com/li1094/CourseHub/releases/tag/v1.1.0"
+  "version": "v1.1.1",
+  "notes": "【自动更新链路测试版 v1.1.1】\n1. 用于验证从 v1.1.0 启动自动弹窗、国内加速镜像下载、SHA256 校验与静默覆写重启全流程\n2. 升级完成后窗口标题与版本号将自动更新为 v1.1.1，原有配置、AI Key 与已有题库全部保留",
+  "patch_name": "CourseHub-v1.1.1-Patch.exe",
+  "patch_url": "https://github.com/li1094/CourseHub/releases/download/v1.1.1/CourseHub-v1.1.1-Patch.exe",
+  "patch_sha256": "bc9a6bdbd3f2436f0d2d8ed3044be1f399d84d5e3ed1c4cc51f2ae12c99329b6",
+  "patch_size": 16039520,
+  "release_url": "https://github.com/li1094/CourseHub/releases/tag/v1.1.1"
 }

@@ -1077,7 +1077,7 @@ def _run_native_desktop_app(host: str, port: int) -> bool:
     try:
         webview.settings["ALLOW_DOWNLOADS"] = True
         webview.create_window(
-            "CourseHub v1.1.0",
+            "CourseHub v1.1.1",
             url=url,
             width=1320,
             height=860,

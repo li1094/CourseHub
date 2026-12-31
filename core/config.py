@@ -1,4 +1,4 @@
-"""Unified configuration manager with atomic JSON persistence (CourseHub v1.1.0)."""
+"""Unified configuration manager with atomic JSON persistence (CourseHub v1.1.1)."""
 from __future__ import annotations
 
 import json
@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-APP_VERSION = "v1.1.0"
+APP_VERSION = "v1.1.1"
 GITHUB_REPO = "li1094/CourseHub"
 
 if getattr(sys, "frozen", False):
